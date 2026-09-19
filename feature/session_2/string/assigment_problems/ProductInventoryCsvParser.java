@@ -1,0 +1,10 @@
+public class ProductInventoryCsvParser {
+
+    static void parseInventoryRecord(String csvLine){
+        String[] f=csvLine.split(",");
+        if(f.length!=3){System.out.println("Invalid Record");return;}
+        System.out.println("Product: "+f[0]+" | SKU: "+f[1]+" | Qty: "+f[2]);
+    }
+    public static void main(String[] args){parseInventoryRecord("Wireless Mouse,WM-2201,150");}
+
+}
