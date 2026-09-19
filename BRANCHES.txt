@@ -1,0 +1,17 @@
+GIT BRANCHES INCLUDED
+
+main
+develop
+feature/session_1
+feature/session_2
+feature/session_3
+feature/session_4
+feature/session_5
+feature/session_6
+
+This archive contains the .git directory, so the branches are preserved.
+After extraction in VS Code terminal:
+    git branch
+    git switch feature/session_1
+
+The currently checked-out branch in the archive is feature/session_6.
